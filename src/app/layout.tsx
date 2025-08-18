@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import ErrorBoundary from "./error-boundary";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -15,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="zh-CN">
       <head>
         {/* 预设置CSS变量，确保在服务器端渲染时就有默认值 */}
         <style dangerouslySetInnerHTML={{
@@ -35,8 +36,10 @@ export default function RootLayout({
           `
         }} />
       </head>
-      <body className={inter.className} style={{ margin: 0, padding: 0, height: '100vh', overflow: 'hidden' }}>
-        {children}
+      <body className={inter.className} style={{ margin: 0, padding: 0 }}>
+        <ErrorBoundary>
+          {children}
+        </ErrorBoundary>
       </body>
     </html>
   );

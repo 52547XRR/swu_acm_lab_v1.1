@@ -18,14 +18,95 @@ body {
   height: auto !important;
 }
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
 #__next {
   height: 100%;
+}
+
+/* 添加 Tailwind CSS 动画类 */
+@keyframes first {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+@keyframes second {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(-30px, 50px) scale(1.1);
+  }
+  66% {
+    transform: translate(20px, -20px) scale(0.9);
+  }
+}
+
+@keyframes third {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, 50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, -20px) scale(0.9);
+  }
+}
+
+@keyframes fourth {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(-30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(20px, 20px) scale(0.9);
+  }
+}
+
+@keyframes fifth {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, 50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, -20px) scale(0.9);
+  }
+}
+
+.animate-first {
+  animation: first 4s linear infinite;
+}
+
+.animate-second {
+  animation: second 4s linear infinite;
+}
+
+.animate-third {
+  animation: third 4s linear infinite;
+}
+
+.animate-fourth {
+  animation: fourth 4s linear infinite;
+}
+
+.animate-fifth {
+  animation: fifth 4s linear infinite;
+}
+
+/* 添加 line-clamp 样式 */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
